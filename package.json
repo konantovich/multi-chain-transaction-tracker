@@ -1,0 +1,14 @@
+{
+   "name": "transaction-bonus",
+   "version": "1.0.0",
+   "description": "",
+   "type": "module",
+   "scripts": {
+      "start-sol": "node solTransInterceptor.js"
+   },
+   "license": "ISC",
+   "dependencies": {
+      "@solana/web3.js": "^1.98.4",
+      "nodenv": "^0.1.0"
+   }
+}
